@@ -1,27 +1,31 @@
-# AiAnalyticsDashboard
+# AI-Powered Real-Time Analytics Dashboard
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.12.
+## 🚀 Overview
+A real-time analytics dashboard built with Angular, ECharts, and AI integration.  
+Streams live data, visualizes it in interactive charts, and generates AI-driven insights.
 
-## Development server
+## ✨ Features
+- Real-time chart updates via WebSockets
+- AI-powered data summarization
+- Role-based authentication
+- Responsive design with dark/light mode
+- Export to PDF/Excel
+- Offline support (PWA)
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 🛠 Tech Stack
+- Angular 18 + Standalone Components
+- TailwindCSS + Angular Material
+- Apache ECharts
+- NgRx for state management
+- Node.js + Socket.IO backend
+- OpenAI API for insights
 
-## Code scaffolding
+## 📸 Screenshots
+*(Coming soon — will add as we develop)*
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
-
-## Build
-
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 📦 Installation
+```bash
+git clone https://github.com/YOUR-USERNAME/ai-analytics-dashboard.git
+cd ai-analytics-dashboard
+npm install
+ng serve
